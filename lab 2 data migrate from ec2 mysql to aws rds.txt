@@ -1,0 +1,18 @@
+1. create ec2 and connect
+2. install MySQL server and create database .
+3. create RDS database
+	MySQL
+	db instance identifire-database1060
+	username- admin
+	password - ....
+	connectivity - select ec2
+4. after create go to ec2 cmd
+5. run the commands
+	$ MySQL -h <endpoint> -u admin -p
+6. enter the database password
+7. create same database as in ec2 .
+8. exit .
+9. dump
+	$ sudo mysqldump -u root -p database name > database name.sql
+	$ MySQL -h <endpoint> -u admin -p database name < database name.sql
+	$ MySQL -h <endpoint> -u admin -p

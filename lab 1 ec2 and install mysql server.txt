@@ -1,0 +1,15 @@
+1. create ec2 instance and connect through ssh .
+
+2. Install MySQL server 
+
+$ sudo yum update -y
+$ sudo yum install mariadb105-server -y
+$ sudo systemctl start MariaDB
+$ sudo systemctl enable MariaDB
+
+3. add database and table 
+
+$ create database dypiu;
+$ use dypiu;
+$ create table student(id int,name text);
+$ insert into student values(1060,"prasad");

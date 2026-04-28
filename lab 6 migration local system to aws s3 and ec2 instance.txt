@@ -1,0 +1,5 @@
+1. create file on notpad and add data
+2. create s3 bucket and upload that file 
+3. create ec2 instance and connect it
+	$ aws configure
+	$ aws s3 cp s3://bucket name/hello.txt .

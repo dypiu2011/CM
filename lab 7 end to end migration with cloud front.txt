@@ -1,0 +1,17 @@
+1. create s3 bucket
+2. create index.html file and add code .
+3. add this file in the bucket .
+4. create ec2 instance 
+5. connect it and install http server
+6. aws configure
+	$ sudo -i
+	$ aws configure
+	$ aws s3 cp s3://bucket name/index.html /var/www/html/
+7. go to cloud front and create distribution 
+- pay as you go
+- select s3 bucket
+- create
+- edit setting
+- add index.html 
+8. copy distribution domain name and paste in new page .
+	

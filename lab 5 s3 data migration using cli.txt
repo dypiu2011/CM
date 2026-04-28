@@ -1,0 +1,15 @@
+1. create s3 bucket
+2. create ec2 instance
+3. connect the instance
+4. rum command
+	$ echo "my name is prasad" > name .txt
+	$ vi migration.sh
+	  - #!/bin/bash
+	  - aws s3 cp /home/ec2-user/name.txt s3:/bucket name/
+	$ chmod 744 migration.sh
+	$ ./migration.sh
+	$ vi sync.sh
+	  - aws s3 sync s3://bucket name/
+	$ sudo yum install cronie -y
+	$ crontab -e
+	  - */5 * * * * /home/ec2-user/name.txt

@@ -1,0 +1,7 @@
+1. create ec2 instance and connect it
+2. install https server
+3. go to ec2 and select the instance
+4. go to images - templates
+5. create ami
+6. create ec2 using this ami
+7. copy the ip of instance and paste it
